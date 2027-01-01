@@ -1,0 +1,398 @@
+{
+  "format_version": "1",
+  "items": {
+    "minecraft:polished_blackstone_button": [
+      {
+        "name": "sc_keypad",
+        "allow_offhand": true,
+        "display_name": "Security Keypad",
+        "custom_model_data": 1001,
+        "icon": "sc_keypad"
+      }
+    ],
+    "minecraft:chiseled_polished_blackstone": [
+      {
+        "name": "sc_keycard_reader",
+        "allow_offhand": true,
+        "display_name": "Keycard Reader",
+        "custom_model_data": 1002,
+        "icon": "sc_keycard_reader"
+      }
+    ],
+    "minecraft:observer": [
+      {
+        "name": "sc_retinal_scanner",
+        "allow_offhand": true,
+        "display_name": "Retinal Scanner",
+        "custom_model_data": 1003,
+        "icon": "sc_retinal_scanner"
+      }
+    ],
+    "minecraft:trapped_chest": [
+      {
+        "name": "sc_password_chest",
+        "allow_offhand": true,
+        "display_name": "Password-Protected Chest",
+        "custom_model_data": 1004,
+        "icon": "sc_password_chest"
+      }
+    ],
+    "minecraft:blast_furnace": [
+      {
+        "name": "sc_password_furnace",
+        "allow_offhand": true,
+        "display_name": "Password-Protected Furnace",
+        "custom_model_data": 1005,
+        "icon": "sc_password_furnace"
+      }
+    ],
+    "minecraft:lectern": [
+      {
+        "name": "sc_username_logger",
+        "allow_offhand": true,
+        "display_name": "Username Logger",
+        "custom_model_data": 1006,
+        "icon": "sc_username_logger"
+      }
+    ],
+    "minecraft:dropper": [
+      {
+        "name": "sc_inventory_scanner",
+        "allow_offhand": true,
+        "display_name": "Inventory Scanner",
+        "custom_model_data": 1007,
+        "icon": "sc_inventory_scanner"
+      }
+    ],
+    "minecraft:redstone_lamp": [
+      {
+        "name": "sc_laser_block",
+        "allow_offhand": true,
+        "display_name": "Laser Block",
+        "custom_model_data": 1010,
+        "icon": "sc_laser_block"
+      }
+    ],
+    "minecraft:dispenser": [
+      {
+        "name": "sc_security_camera",
+        "allow_offhand": true,
+        "display_name": "Security Camera",
+        "custom_model_data": 1011,
+        "icon": "sc_security_camera"
+      }
+    ],
+    "minecraft:cartography_table": [
+      {
+        "name": "sc_cctv_monitor",
+        "allow_offhand": true,
+        "display_name": "CCTV Control Desk",
+        "custom_model_data": 1018,
+        "icon": "sc_cctv_monitor"
+      }
+    ],
+    "minecraft:bell": [
+      {
+        "name": "sc_alarm",
+        "allow_offhand": true,
+        "display_name": "Security Alarm",
+        "custom_model_data": 1012,
+        "icon": "sc_alarm"
+      }
+    ],
+    "minecraft:piston": [
+      {
+        "name": "sc_sentry",
+        "allow_offhand": true,
+        "display_name": "Automated Sentry Turret",
+        "custom_model_data": 1013,
+        "icon": "sc_sentry"
+      }
+    ],
+    "minecraft:lodestone": [
+      {
+        "name": "sc_trophy_system",
+        "allow_offhand": true,
+        "display_name": "Trophy System",
+        "custom_model_data": 1014,
+        "icon": "sc_trophy_system"
+      }
+    ],
+    "minecraft:iron_bars": [
+      {
+        "name": "sc_cage_trap",
+        "allow_offhand": true,
+        "display_name": "Cage Trap",
+        "custom_model_data": 1015,
+        "icon": "sc_cage_trap"
+      },
+      {
+        "name": "sc_reinforced_iron_bars",
+        "allow_offhand": true,
+        "display_name": "Reinforced Iron Bars",
+        "custom_model_data": 1036,
+        "icon": "sc_reinforced_iron_bars"
+      }
+    ],
+    "minecraft:light_blue_terracotta": [
+      {
+        "name": "sc_fake_water",
+        "allow_offhand": true,
+        "display_name": "Harming Fake Water",
+        "custom_model_data": 1016,
+        "icon": "sc_fake_water"
+      }
+    ],
+    "minecraft:orange_terracotta": [
+      {
+        "name": "sc_fake_lava",
+        "allow_offhand": true,
+        "display_name": "Healing Fake Lava",
+        "custom_model_data": 1017,
+        "icon": "sc_fake_lava"
+      }
+    ],
+    "minecraft:heavy_weighted_pressure_plate": [
+      {
+        "name": "sc_landmine",
+        "allow_offhand": true,
+        "display_name": "Landmine",
+        "custom_model_data": 1020,
+        "icon": "sc_landmine"
+      }
+    ],
+    "minecraft:light_weighted_pressure_plate": [
+      {
+        "name": "sc_bouncing_betty",
+        "allow_offhand": true,
+        "display_name": "Bouncing Betty",
+        "custom_model_data": 1021,
+        "icon": "sc_bouncing_betty"
+      }
+    ],
+    "minecraft:tripwire_hook": [
+      {
+        "name": "sc_claymore",
+        "allow_offhand": true,
+        "display_name": "Claymore Mine",
+        "custom_model_data": 1022,
+        "icon": "sc_claymore"
+      }
+    ],
+    "minecraft:detector_rail": [
+      {
+        "name": "sc_track_mine",
+        "allow_offhand": true,
+        "display_name": "Track Mine",
+        "custom_model_data": 1023,
+        "icon": "sc_track_mine"
+      }
+    ],
+    "minecraft:chest": [
+      {
+        "name": "sc_chest_mine",
+        "allow_offhand": true,
+        "display_name": "Trap Chest Mine",
+        "custom_model_data": 1024,
+        "icon": "sc_chest_mine"
+      }
+    ],
+    "minecraft:furnace": [
+      {
+        "name": "sc_furnace_mine",
+        "allow_offhand": true,
+        "display_name": "Trap Furnace Mine",
+        "custom_model_data": 1025,
+        "icon": "sc_furnace_mine"
+      }
+    ],
+    "minecraft:obsidian": [
+      {
+        "name": "sc_ims",
+        "allow_offhand": true,
+        "display_name": "I.M.S. (Intelligent Munitions)",
+        "custom_model_data": 1026,
+        "icon": "sc_ims"
+      }
+    ],
+    "minecraft:iron_door": [
+      {
+        "name": "sc_reinforced_door",
+        "allow_offhand": true,
+        "display_name": "Reinforced Iron Door",
+        "custom_model_data": 1030,
+        "icon": "sc_reinforced_door"
+      }
+    ],
+    "minecraft:iron_trapdoor": [
+      {
+        "name": "sc_reinforced_trapdoor",
+        "allow_offhand": true,
+        "display_name": "Reinforced Iron Trapdoor",
+        "custom_model_data": 1031,
+        "icon": "sc_reinforced_trapdoor"
+      }
+    ],
+    "minecraft:stone_bricks": [
+      {
+        "name": "sc_reinforced_stone",
+        "allow_offhand": true,
+        "display_name": "Reinforced Stone",
+        "custom_model_data": 1032,
+        "icon": "sc_reinforced_stone"
+      }
+    ],
+    "minecraft:crying_obsidian": [
+      {
+        "name": "sc_reinforced_obsidian",
+        "allow_offhand": true,
+        "display_name": "Reinforced Obsidian",
+        "custom_model_data": 1033,
+        "icon": "sc_reinforced_obsidian"
+      }
+    ],
+    "minecraft:reinforced_deepslate": [
+      {
+        "name": "sc_reinforced_deepslate",
+        "allow_offhand": true,
+        "display_name": "Reinforced Deepslate",
+        "custom_model_data": 1034,
+        "icon": "sc_reinforced_deepslate"
+      }
+    ],
+    "minecraft:tinted_glass": [
+      {
+        "name": "sc_reinforced_glass",
+        "allow_offhand": true,
+        "display_name": "Reinforced Glass",
+        "custom_model_data": 1035,
+        "icon": "sc_reinforced_glass"
+      }
+    ],
+    "minecraft:paper": [
+      {
+        "name": "sc_keycard_1",
+        "allow_offhand": true,
+        "display_name": "Keycard (Level 1)",
+        "custom_model_data": 1041,
+        "icon": "sc_keycard_1"
+      },
+      {
+        "name": "sc_keycard_2",
+        "allow_offhand": true,
+        "display_name": "Keycard (Level 2)",
+        "custom_model_data": 1042,
+        "icon": "sc_keycard_2"
+      },
+      {
+        "name": "sc_keycard_3",
+        "allow_offhand": true,
+        "display_name": "Keycard (Level 3)",
+        "custom_model_data": 1043,
+        "icon": "sc_keycard_3"
+      },
+      {
+        "name": "sc_keycard_4",
+        "allow_offhand": true,
+        "display_name": "Keycard (Level 4)",
+        "custom_model_data": 1044,
+        "icon": "sc_keycard_4"
+      },
+      {
+        "name": "sc_keycard_5",
+        "allow_offhand": true,
+        "display_name": "Keycard (Level 5)",
+        "custom_model_data": 1045,
+        "icon": "sc_keycard_5"
+      }
+    ],
+    "minecraft:shears": [
+      {
+        "name": "sc_remover",
+        "allow_offhand": true,
+        "display_name": "Universal Block Remover",
+        "custom_model_data": 1050,
+        "icon": "sc_remover"
+      },
+      {
+        "name": "sc_wire_cutters",
+        "allow_offhand": true,
+        "display_name": "Wire Cutters",
+        "custom_model_data": 1054,
+        "icon": "sc_wire_cutters"
+      }
+    ],
+    "minecraft:iron_axe": [
+      {
+        "name": "sc_reinforcer",
+        "allow_offhand": true,
+        "display_name": "Universal Block Reinforcer",
+        "custom_model_data": 1051,
+        "icon": "sc_reinforcer"
+      }
+    ],
+    "minecraft:name_tag": [
+      {
+        "name": "sc_key_changer",
+        "allow_offhand": true,
+        "display_name": "Universal Key Changer",
+        "custom_model_data": 1052,
+        "icon": "sc_key_changer"
+      }
+    ],
+    "minecraft:comparator": [
+      {
+        "name": "sc_codebreaker",
+        "allow_offhand": true,
+        "display_name": "Codebreaker",
+        "custom_model_data": 1053,
+        "icon": "sc_codebreaker"
+      }
+    ],
+    "minecraft:spyglass": [
+      {
+        "name": "sc_camera_monitor",
+        "allow_offhand": true,
+        "display_name": "Camera Monitor",
+        "custom_model_data": 1055,
+        "icon": "sc_camera_monitor"
+      }
+    ],
+    "minecraft:recovery_compass": [
+      {
+        "name": "sc_mrat",
+        "allow_offhand": true,
+        "display_name": "Mine Remote Access Tool",
+        "custom_model_data": 1056,
+        "icon": "sc_mrat"
+      }
+    ],
+    "minecraft:clock": [
+      {
+        "name": "sc_portable_radar",
+        "allow_offhand": true,
+        "display_name": "Portable Radar",
+        "custom_model_data": 1057,
+        "icon": "sc_portable_radar"
+      }
+    ],
+    "minecraft:blaze_rod": [
+      {
+        "name": "sc_taser",
+        "allow_offhand": true,
+        "display_name": "Taser",
+        "custom_model_data": 1058,
+        "icon": "sc_taser"
+      }
+    ],
+    "minecraft:written_book": [
+      {
+        "name": "sc_manual",
+        "allow_offhand": true,
+        "display_name": "SecurityCraft Manual",
+        "custom_model_data": 1059,
+        "icon": "sc_manual"
+      }
+    ]
+  }
+}

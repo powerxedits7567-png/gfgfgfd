@@ -1,0 +1,40 @@
+name: SecurityCraftPaper
+version: '2.0.0-CROSSPLAY'
+main: net.geforce.securitycraft.SecurityCraftPaper
+api-version: '1.20'
+author: Geforce132 (Ported to PaperMC Crossplay)
+description: Cross-platform port of SecurityCraft for PaperMC with Bedrock NetherNet (GeyserMC), ViaVersion, and Modded Client support.
+softdepend:
+  - Geyser-Spigot
+  - Floodgate
+  - ViaVersion
+  - ViaBackwards
+  - ViaRewind
+
+commands:
+  securitycraft:
+    description: Opens the SecurityCraft Blocks & Tools Catalog GUI or runs subcommands
+    aliases: [sc, sec]
+    permission: securitycraft.use
+    usage: /sc [menu|recipe|kit|give|book|whitelist|status|list|reload]
+  givekeycard:
+    description: Give a player a SecurityCraft keycard (levels 1-5)
+    permission: securitycraft.admin.give
+    usage: /givekeycard <player> <level 1-5>
+
+permissions:
+  securitycraft.use:
+    description: Allows crafting and interacting with security blocks
+    default: true
+  securitycraft.remover:
+    description: Allows using the Universal Block Remover (OP and Staff only)
+    default: op
+  securitycraft.staff:
+    description: Staff access for SecurityCraft moderation tools (LuckPerms compatible)
+    default: op
+  securitycraft.admin.give:
+    description: Give SecurityCraft custom items
+    default: op
+  securitycraft.admin.reload:
+    description: Reload SecurityCraft configurations
+    default: op

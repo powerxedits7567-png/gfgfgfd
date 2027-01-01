@@ -1,0 +1,95 @@
+# ======================================================== #
+#        SECURITYCRAFT FOR PAPERMC (BEDROCK & JAVA)        #
+# ======================================================== #
+
+settings:
+  # Enable native Bedrock Custom Modal Forms via GeyserMC Cumulus API
+  enable-geyser-forms: true
+
+  # Automatically unlock all 45 SecurityCraft recipes in every player's real Inventory Recipe Book
+  unlock-recipes-on-join: true
+
+  # Give players the SecurityCraft Manual in their real inventory on join (tracked per player via PDC)
+  give-manual-on-join: true
+
+  # Automatically ensure Creative Mode players have the SecurityCraft Manual in their real hotbar/inventory
+  give-manual-in-creative: true
+  
+  # How long (in ticks, 20 ticks = 1 second) redstone signals stay on after valid PIN/Card
+  keypad-pulse-ticks: 60
+  
+  # Maximum failed attempts before keypad temporary lockout (0 to disable)
+  max-passcode-attempts: 5
+  lockout-seconds: 30
+
+laser-block:
+  # Maximum distance in blocks laser beams can link
+  max-distance: 25
+  # Should the laser deal damage if an intruder trips it?
+  damage-intruders: true
+  damage-amount: 4.0
+  # Play alarm siren sound across the area
+  play-alarm-sound: true
+  # Particle type used for laser beam (REDSTONE, CRIT, FLAME, SONIC_BOOM)
+  particle-type: "REDSTONE"
+
+retinal-scanner:
+  # Maximum distance a player can be scanned from
+  scan-distance: 4.0
+  # Require exact eye-line alignment
+  require-direct-look: true
+
+landmines:
+  # Explosion strength (TNT = 4.0)
+  explosion-power: 3.5
+  # Can be defused with Shears/Wire Cutters
+  allow-wire-cutter-defuse: true
+  # Should mines damage blocks or only entities
+  damage-terrain: false
+
+reinforced-blocks:
+  # List of blocks that can be reinforced
+  indestructible-to-tnt: true
+  indestructible-to-wither: true
+  piston-push-immune: true
+
+base-protection:
+  # Radius in blocks around any Keypad, Keycard Reader, Retinal Scanner,
+  # Reinforced Door/Trapdoor, or CCTV Desk where unauthorized players cannot
+  # break, place, or blow up blocks to tunnel into a base (set to 0 to disable)
+  radius: 8
+  # Allow the base owner and whitelisted players to break & place normal blocks inside their own base
+  allow-authorized-players: true
+  # Allow Server OPs to break & place normal blocks inside any base protection radius
+  allow-op-bypass: true
+  # Prevent unauthorized intruders from placing blocks (TNT, ladders, water/lava, scaffolding) inside a base radius
+  prevent-unauthorized-placing: true
+
+cctv:
+  # Keep false so players cannot move/fly their avatar around through walls — only rotate the camera 360 degrees!
+  allow-avatar-roaming: false
+  # Distance in blocks a player can move around when allow-avatar-roaming is true (0 = camera rotation only)
+  roam-radius: 0
+
+username-logger:
+  # Maximum recent entries shown on Active Log pages before older logs move into Archive pages (27 per page)
+  max-active-entries: 54
+  # Automatically move logs older than this many hours into Archive pages (never deleted; 0 to archive by count only)
+  archive-after-hours: 24
+
+compatibility:
+  # Support older & newer Java clients via ViaVersion, ViaBackwards, and ViaRewind
+  enable-viaversion-bridge: true
+  # Support Forge, NeoForge, Fabric & Quilt modded clients on Paper (standard recipe sync for JEI/REI/EMI)
+  enable-modded-client-support: true
+  # Automatically copy Bedrock .mcpack & Geyser custom_mappings into plugins/Geyser-Spigot/ on startup
+  auto-install-geyser-pack: true
+  # Bedrock GeyserMC transport mode (modern Bedrock uses NetherNet WebRTC + TCP/UDP signaling instead of RakNet)
+  geyser-transport: "nethernet"
+
+resource-pack:
+  # Set enabled: true and paste a direct HTTPS link to SecurityCraft-Java-ViaVer-Pack.zip
+  # to automatically push Forge-style block & item textures to Java & ViaVersion players on join!
+  enabled: false
+  url: ""
+  prompt: "<aqua>SecurityCraft Forge-Style Textures (Java & ViaVersion)</aqua>"

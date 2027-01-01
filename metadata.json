@@ -1,0 +1,6 @@
+{
+  "name": "SecurityCraft for PaperMC (Bedrock & Java)",
+  "description": "Crossplay PaperMC plugin suite & interactive studio porting Geforce132's SecurityCraft mod to Paper servers with GeyserMC Bedrock support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

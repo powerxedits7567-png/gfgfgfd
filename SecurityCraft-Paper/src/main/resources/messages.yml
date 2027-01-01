@@ -1,0 +1,11 @@
+prefix: "<dark_gray>[<aqua><bold>SecurityCraft</bold></aqua>]</dark_gray> "
+
+access-granted: "<green>✔ Access Granted. Identity/Passcode verified.</green>"
+access-denied: "<red>✘ Access Denied! Unauthorized biometric or invalid passcode.</red>"
+keypad-locked: "<red>⚠ Keypad is locked down for <gold>{time}</gold> seconds due to repeated failed attempts.</red>"
+pin-set-success: "<green>✔ Security passcode successfully registered!</green>"
+
+laser-tripped: "<dark_red><bold>[ALARM]</bold></dark_red> <red>Laser beam breached at <yellow>{location}</yellow> by <gold>{player}</gold>!</red>"
+mine-defused: "<green>✔ Landmine successfully defused using Wire Cutters.</green>"
+block-reinforced: "<aqua>✔ Block reinforced! Only the owner or admins can modify this block.</aqua>"
+block-protected: "<red>✘ This block is reinforced with SecurityCraft technology. Access denied.</red>"
